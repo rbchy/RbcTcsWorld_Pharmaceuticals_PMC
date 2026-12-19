@@ -1,0 +1,8 @@
+{
+  "name": "RbcTcsWorld_Pharmaceuticals_PMC",
+  "tests": 81,
+  "result": "81 / 81",
+  "passed": 81,
+  "skipped": 0,
+  "counted_from": "JUnit reports of the latest green CI run on the default branch"
+}
